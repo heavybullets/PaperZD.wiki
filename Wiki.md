@@ -1,3 +1,5 @@
+# Overview
+
 PaperZD exists as an answer for Unreal Engine’s lack of support for 2D based games, and seeks to help its users to easily create complex animated characters, by binding the logic in a similar fashion as it’s done in usual 3D development, while adjusting the experience to better serve a 2D game.
 
 The plugin comes with its own “Animation Blueprint” implementation (paired with a custom blueprint compiler) with its own Animation Graph, this allows for easy to follow animation logic for each character or entity.
@@ -5,6 +7,7 @@ The plugin comes with its own “Animation Blueprint” implementation (paired w
 ![1_Overview](https://github.com/user-attachments/assets/224d91e1-a7d1-43a6-a178-2bb9d77d77b2)
 
 Support for specialized “Animation Notifies” is also present and can be added to each animation sequence that requires it.
+
 
 ![2_Overview](https://github.com/user-attachments/assets/c4945a4d-d3d8-450c-9b0a-80494e71b018)
 
