@@ -5,7 +5,7 @@ The first step when creating a new character, is to create what’s called an �
 
 ![4_Creation-of-the-Animation-Source](https://github.com/user-attachments/assets/3e788b2c-ae06-4210-95eb-4f6c7d5bfd3e)
 
-`Note: If there aren’t any extra Animation Sources supported besides Paper2D Flipbooks, the system will now create a new asset, otherwise it will ask you to first identify which type of Animation Source you want to create.`
+> Note: If there aren’t any extra Animation Sources supported besides Paper2D Flipbooks, the system will now create a new asset, otherwise it will ask you to first identify which type of Animation Source you want to create.
 
 With the newly created Animation Source, which we named “MyAnimSource” we will begin the setup of the animations for our character. 
 
