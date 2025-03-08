@@ -1,4 +1,4 @@
-# The animation objects
+# Creating Animation Objects
 ## Creation of Animation Source
 
 The first step when creating a new character, is to create what’s called an “Animation Source”. This object works as the source of animations that the AnimationBlueprints can use to render the character and control its playback. By default PaperZD comes with a **“Flipbook Animation Source”** which lets the system know how to manage and render flipbook animated characters, but other different sources can be created which can have other features (like being skeleton based and thus, being able to opt-in for blending support). First, right click on your content browser and go to the “PaperZetaD” section and create a new **“Animation Source”**:
@@ -33,7 +33,7 @@ We’ll call this AnimSequence “MyFirstAnimSequence”
 
 After that, double click on either your Animation Source or your AnimSequence, to enter the Animation Editor.
 
-# Editor overview
+# Editors
 ## The Animation Editor
 
 When first opening the asset, you’ll find yourself with the following view:
@@ -94,3 +94,18 @@ We’ll call it “MyAnimBP”
 
 This asset will open the “Animation Blueprint Editor”
 
+## The Animation Blueprint Editor
+
+When opening the Animation Blueprint Editor for the first time, you’ll see a familiar Blueprint Editor window, with an Event Graph and an added “Animation Graph”
+
+![21_The-Animation-Blueprint-Editor](https://github.com/user-attachments/assets/3d55bfaf-2039-47bd-87ce-02bef6723e57)
+
+Double clicking the Animation Graph enables you to modify the logic that the blueprint will follow to render the final animation.
+
+![22_The-Animation-Blueprint-Editor](https://github.com/user-attachments/assets/d05212f9-26e0-4ab4-bba8-5a0ff4d16f2a)
+
+As a simple approach, we will use a “Select” node to switch between our two already created animations, depending on the velocity of the Character, displaying the Walk animation when moving and the Idle animation when not.
+
+![23_The-Animation-Blueprint-Editor](https://github.com/user-attachments/assets/2815da49-03e4-4c51-bf0b-d2fac607e4c3)
+
+Other nodes can also be used to specify more complex behavior, like using animation state machines. Those we’ll be explained in later chapters.
