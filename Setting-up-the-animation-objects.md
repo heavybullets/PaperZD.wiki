@@ -33,7 +33,6 @@ We’ll call this AnimSequence “MyFirstAnimSequence”
 
 After that, double click on either your Animation Source or your AnimSequence, to enter the Animation Editor.
 
-# Editors
 ## The Animation Editor
 
 When first opening the asset, you’ll find yourself with the following view:
