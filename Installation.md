@@ -1,3 +1,5 @@
+# How to install
+
 If downloaded via the Marketplace/FAB, installation is already done and the plugin should just be enabled via the “Plugins” menu (An engine restart will be required).
 
 ![3_Installation](https://github.com/user-attachments/assets/ce446092-dca5-4850-860c-5f9710e4dc2e)
