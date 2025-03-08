@@ -1,4 +1,4 @@
-# Setup
+# The animation objects
 ## Creation of Animation Source
 
 The first step when creating a new character, is to create what’s called an “Animation Source”. This object works as the source of animations that the AnimationBlueprints can use to render the character and control its playback. By default PaperZD comes with a **“Flipbook Animation Source”** which lets the system know how to manage and render flipbook animated characters, but other different sources can be created which can have other features (like being skeleton based and thus, being able to opt-in for blending support). First, right click on your content browser and go to the “PaperZetaD” section and create a new **“Animation Source”**:
