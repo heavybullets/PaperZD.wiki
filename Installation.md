@@ -1,4 +1,4 @@
-# How to install
+## How to install
 
 If downloaded via the Marketplace/FAB, installation is already done and the plugin should just be enabled via the “Plugins” menu (An engine restart will be required).
 
