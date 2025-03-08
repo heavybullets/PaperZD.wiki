@@ -7,7 +7,7 @@ For installing PaperZD as a “Project Plugin”, follow the same steps that on 
 
 Installation of extensions can be performed by adding “Plugin Extensions”, which are intermediary plugins that give PaperZD the ability to manage other types of animation sources besides Paper2D. Due to the nature of these tools being external to the engine, said extensions cannot be provided in the marketplace and must be installed separately (More information in the “Adding support for custom animation sources” section).
 
-### Important:
+### Important
 For any project using C++ plugins, the user needs to be able to compile the projects. This requires having a valid VisualStudio and toolchain installations even on **Blueprint Only** projects.
 
 
