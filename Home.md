@@ -8,7 +8,6 @@ The plugin comes with its own “Animation Blueprint” implementation (paired w
 
 Support for specialized “Animation Notifies” is also present and can be added to each animation sequence that requires it.
 
-
 ![2_Overview](https://github.com/user-attachments/assets/c4945a4d-d3d8-450c-9b0a-80494e71b018)
 
 Besides this, a plethora of other 2D specific features are available for the user which will help create rich and complex characters without the fuss of having to manage the timings themselves.
